@@ -1,0 +1,9 @@
+Index,Model,GroupCV Acc,GroupCV Macro-F1,GroupCV QWK,GroupCV Log-Loss
+0,03. Ordinal LogReg (Core-3),0.4727,0.4510,0.3229,1.0568
+1,05. LDA (Core-3),0.4727,0.4510,0.3229,1.0708
+2,16. Soft Voting (LR+Ord+LDA),0.4727,0.4510,0.3229,1.0596
+3,02. LogReg (Core-3),0.4636,0.4461,0.3125,1.0611
+4,"14. LogReg (TE-Full, w/ IDs)",0.4091,0.3959,0.2720,1.1004
+5,07. SVC RBF (Core-3),0.4455,0.4396,0.2355,1.0954
+6,"10. Random Forest (d=3, Core-3)",0.4091,0.4020,0.2331,1.0891
+7,01. Dummy (Most Freq),0.3455,0.1710,0.0000,23.5922

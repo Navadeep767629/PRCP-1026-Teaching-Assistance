@@ -1,0 +1,6 @@
+Index,Model,Nested Acc,Nested Macro-F1,Nested QWK,Nested Log-Loss,Best Params (Full Fit)
+0,LogReg (Core-3),0.4606,0.4477,0.2891,1.0947,{'clf__C': 0.25}
+1,OrdinalLR (Core-3),0.4606,0.4487,0.2806,1.0922,{'clf__estimator__C': 0.25}
+3,Random Forest (Core-3),0.4212,0.4031,0.2744,1.0928,"{'clf__max_depth': 2, 'clf__min_samples_leaf': 5}"
+4,LogReg (TE-Full),0.4364,0.4241,0.2517,1.0873,{'clf__C': 0.1}
+2,SVC RBF (Core-3),0.3545,0.3023,0.0873,1.1162,"{'clf__C': 2.0, 'clf__gamma': 0.5}"

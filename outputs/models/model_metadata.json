@@ -1,0 +1,18 @@
+{
+  "model_name": "TAE-LogReg-Core3-v1.0",
+  "feature_order": [
+    "Native_bin",
+    "Summer_bin",
+    "Class_size"
+  ],
+  "class_labels": {
+    "0": "Low (1)",
+    "1": "Medium (2)",
+    "2": "High (3)"
+  },
+  "trained_on_n": 110,
+  "cv_accuracy": 0.47727272727272735,
+  "cv_qwk": 0.3274513413996958,
+  "sklearn_version": "1.6.1",
+  "notes": "Regularized Multinomial Logistic Regression on Core-3 features (Native_bin, Summer_bin, standardized Class_size). Trained on exact-deduplicated UW-Madison TAE dataset (N=110 unique records). Human-in-the-loop coaching use only."
+}

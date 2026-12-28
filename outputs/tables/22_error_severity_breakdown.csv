@@ -1,0 +1,4 @@
+Index,Rank Error |y - ŷ|,Count,Share (%)
+0,0 (Exact Hit),50,45.4545
+1,1 (Adjacent Tier),45,40.9091
+2,2 (Severe: Low↔High),15,13.6364

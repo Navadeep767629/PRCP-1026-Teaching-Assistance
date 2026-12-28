@@ -1,0 +1,3 @@
+Index,Group,Count (n),Actual % High,Predicted % High,Actual % Low,Predicted % Low,Group Accuracy,Group QWK,Mean E[Score] (1-3)
+0,Native English,25,60.0000,100.0000,16.0000,0.0000,60.0000,0.0000,2.3847
+1,Non-Native English,85,27.0588,9.4118,37.6471,56.4706,41.1765,0.1905,1.9086

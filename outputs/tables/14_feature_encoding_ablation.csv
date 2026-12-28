@@ -1,0 +1,19 @@
+Index,Feature Set,Dims,Model,Accuracy,Macro-F1,QWK,MAE
+4,Core-3 (Nat+Sem+Size),3,OrdinalLR,0.4803,0.4725,0.3362,0.6439
+0,Core-2 (Nat+Sem),2,LogReg,0.4682,0.3703,0.3262,0.7318
+1,Core-2 (Nat+Sem),2,OrdinalLR,0.4682,0.3703,0.3262,0.7318
+7,Core-Int (Interaction+Log),4,OrdinalLR,0.4652,0.4502,0.3212,0.6773
+3,Core-3 (Nat+Sem+Size),3,LogReg,0.4773,0.4684,0.3209,0.6561
+6,Core-Int (Interaction+Log),4,LogReg,0.4697,0.4479,0.3199,0.6848
+2,Core-2 (Nat+Sem),2,RandomForest,0.4621,0.3647,0.3196,0.7379
+12,TE-Full (Cross-Fitted),9,LogReg,0.4439,0.4307,0.2645,0.7076
+9,OHE-Rare (min_freq=4),25,LogReg,0.4348,0.4226,0.2638,0.7076
+15,OHE-Full (All 51 IDs),54,LogReg,0.4409,0.4316,0.2547,0.7045
+13,TE-Full (Cross-Fitted),9,OrdinalLR,0.4379,0.4260,0.2508,0.7121
+10,OHE-Rare (min_freq=4),25,OrdinalLR,0.4348,0.4236,0.2499,0.7091
+16,OHE-Full (All 51 IDs),54,OrdinalLR,0.4167,0.4095,0.2159,0.7273
+11,OHE-Rare (min_freq=4),25,RandomForest,0.4091,0.3925,0.2132,0.7621
+5,Core-3 (Nat+Sem+Size),3,RandomForest,0.3667,0.3576,0.1935,0.7788
+17,OHE-Full (All 51 IDs),54,RandomForest,0.3909,0.3742,0.1842,0.7909
+8,Core-Int (Interaction+Log),4,RandomForest,0.3621,0.3531,0.1659,0.7955
+14,TE-Full (Cross-Fitted),9,RandomForest,0.3515,0.3360,0.0890,0.8652

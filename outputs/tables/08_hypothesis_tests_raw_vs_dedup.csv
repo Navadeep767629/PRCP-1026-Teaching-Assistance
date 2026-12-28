@@ -1,0 +1,6 @@
+Index,Feature,Test,DoF,Stat (Raw),p-val (Raw),Cramer V (Raw),Stat (Dedup),p-val (Dedup),Cramer V (Dedup),Verdict after Dedup
+0,Native_teacher,Chi-Square,2,12.1896,0.0023,0.2605,9.5871,0.0083,0.2635,ROBUST SIGNAL
+1,Semester,Chi-Square,2,12.5874,0.0018,0.2655,8.9867,0.0112,0.2529,ROBUST SIGNAL
+2,Instructor,Chi-Square,48,70.9303,0.0174,0.2755,45.6092,0.5713,0.0000,COLLAPSES (Spurious!)
+3,Course,Chi-Square,50,76.6201,0.0091,0.2970,56.0967,0.2570,0.1616,COLLAPSES (Spurious!)
+4,Class_size,Kruskal-Wallis,2,1.5208,0.4675,0.0510,1.6995,0.4275,0.0146,Weak non-linear / tie-breaker

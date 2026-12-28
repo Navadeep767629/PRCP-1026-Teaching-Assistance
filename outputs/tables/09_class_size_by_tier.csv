@@ -1,0 +1,5 @@
+Index,count,mean,median,std,min,max
+Performance_label,,,,,,
+Low,36,28.5833,28.5000,13.7931,3,66
+Medium,36,24.6944,22.0000,11.4762,5,46
+High,38,28.5000,25.0000,13.9473,7,58

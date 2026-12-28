@@ -1,0 +1,10 @@
+Index,Model,Naive Raw CV (Leaked),Raw GroupCV (Leak-Free),Dedup 5x6 CV (Primary),Inflation (Naive - Dedup)
+2,Decision Tree (OHE),0.6114,0.3449,0.3242,0.2871
+1,KNN k=1 (OHE),0.6134,0.3772,0.3318,0.2816
+4,Extra Trees (OHE),0.6301,0.4505,0.3833,0.2468
+5,Gradient Boost (OHE),0.6068,0.3772,0.3636,0.2432
+3,Random Forest (OHE),0.6146,0.4101,0.3788,0.2358
+6,SVC RBF (OHE),0.5272,0.4039,0.4045,0.1227
+7,LogReg (OHE),0.5361,0.4637,0.4409,0.0952
+8,LogReg (TargetEnc),0.4678,0.4703,0.4439,0.0239
+0,Dummy (Most Freq),0.3443,0.3443,0.3455,-0.0012

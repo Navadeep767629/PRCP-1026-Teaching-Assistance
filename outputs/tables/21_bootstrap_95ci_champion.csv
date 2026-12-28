@@ -1,0 +1,5 @@
+Index,Metric,Point Estimate (LOOCV),95% CI Lower,95% CI Upper
+0,Accuracy,0.4545,0.3636,0.5545
+1,Macro-F1,0.4491,0.3547,0.5375
+2,QWK,0.3250,0.1467,0.4884
+3,MAE,0.6818,0.5545,0.8182

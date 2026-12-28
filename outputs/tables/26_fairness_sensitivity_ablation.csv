@@ -1,0 +1,3 @@
+Index,Feature Policy,Accuracy,Macro-F1,QWK,Log-Loss
+0,Core-3 (with Native_teacher),0.4773,0.4674,0.3275,1.0654
+1,Fair-2 (Semester + Class_size ONLY),0.4167,0.4065,0.1064,1.0756

@@ -1,0 +1,7 @@
+Index,Model,5×6 CV Acc,5×6 QWK,Macro-F1,Log-Loss,Inputs Required,Interpretability,Cold-Start Safe,Production Verdict
+0,LogReg (Core-3) ★ CHAMPION,0.4773,0.3275,0.4674,1.0654,3 (no fragile IDs),Excellent (log-odds),Yes (100%),RECOMMENDED CHAMPION
+1,OrdinalLR (Core-3) — Runner-Up,0.4742,0.3237,0.4654,1.0626,3 (no fragile IDs),Excellent (cumulative),Yes (100%),Viable Ordinal Alternative
+2,Soft Voting (LR+Ord+LDA),0.4758,0.3207,0.4665,1.0649,3 (no fragile IDs),Moderate (3-model avg),Yes (100%),"Tied perf., higher complexity"
+3,"LogReg (TE-Full, w/ IDs)",0.4439,0.2645,0.4307,1.0902,5 (IDs drift over time),Moderate,Partial (smoothing),Not recommended (worse QWK)
+4,"Random Forest (d=3, Core-3)",0.4076,0.2571,0.3947,1.1007,3,Low (tree ensemble),Yes,Reject (overfits small N)
+5,Dummy (Most Frequent),0.3455,0.0000,0.1710,23.5922,0,Trivial,Yes,Baseline Only

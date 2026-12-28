@@ -1,0 +1,9 @@
+Index,Native_teacher,Instructor,Course,Semester,Class_size,Class_attribute,Native_label,Semester_label,Performance_label
+0,1,23,3,1,19,3,Native English,Summer,High
+1,2,15,3,1,17,3,Non-Native English,Summer,High
+2,1,23,3,2,49,3,Native English,Regular,High
+3,1,5,2,2,33,3,Native English,Regular,High
+4,2,7,11,2,55,3,Non-Native English,Regular,High
+5,2,23,3,1,20,3,Non-Native English,Summer,High
+6,2,9,5,2,19,3,Non-Native English,Regular,High
+7,2,10,3,2,27,3,Non-Native English,Regular,High

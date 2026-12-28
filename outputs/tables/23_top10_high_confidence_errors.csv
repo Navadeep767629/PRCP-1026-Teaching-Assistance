@@ -1,0 +1,11 @@
+Index,Native_label,Semester_label,Instructor,Course,Class_size,Performance_label,Pred_Label,P_Low,P_Med,P_High
+33,Native English,Summer,13,3,13,Low,High,0.0308,0.2330,0.7361
+63,Native English,Summer,23,3,20,Medium,High,0.0652,0.1549,0.7800
+92,Native English,Regular,17,18,44,Medium,High,0.2502,0.1879,0.5620
+73,Native English,Regular,14,15,32,Low,High,0.1892,0.2867,0.5240
+83,Non-Native English,Regular,9,6,7,High,Medium,0.3330,0.4768,0.1903
+69,Native English,Regular,23,3,38,Low,High,0.1972,0.2584,0.5443
+10,Non-Native English,Regular,10,22,9,High,Medium,0.3400,0.4625,0.1975
+107,Native English,Regular,18,7,48,Low,High,0.2032,0.2153,0.5816
+42,Non-Native English,Regular,16,19,11,High,Medium,0.3467,0.4487,0.2046
+50,Non-Native English,Regular,14,22,17,High,Medium,0.3668,0.4097,0.2235

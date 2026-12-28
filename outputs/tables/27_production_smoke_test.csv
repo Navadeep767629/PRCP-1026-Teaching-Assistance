@@ -1,0 +1,6 @@
+Index,Native_English,Semester,Class_Size,P_Low,P_Med,P_High,Expected_Score,Predicted_Tier,Support_Flag
+0,No,Regular,20,0.3709,0.3861,0.2431,1.8722,Medium (2),Standard
+1,No,Regular,48,0.4592,0.2459,0.2949,1.8358,Low (1),Proactive coaching suggested
+2,Yes,Regular,30,0.2201,0.2844,0.4955,2.2755,High (3),Standard
+3,No,Summer,20,0.1622,0.3253,0.5126,2.3504,High (3),Standard
+4,Yes,Summer,25,0.0680,0.1907,0.7413,2.6732,High (3),Standard

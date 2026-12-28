@@ -1,0 +1,5 @@
+Index,Dataset View,Rows (N),"Class Counts {1,2,3}",Description
+0,Raw (original),151,"{1: 49, 2: 50, 3: 52}",Contains 41 exact duplicates + 4 conflicting groups
+1,Exact-Deduplicated (PRIMARY),110,"{1: 36, 2: 36, 3: 38}",Removes exact repeats; retains legitimate label uncertainty
+2,Strict Majority Consensus,103,"{1: 34, 2: 33, 3: 36}",1 row/feature vector; drops 2 exact 50/50 ties
+3,Pure (Conflict-Free),102,"{1: 34, 2: 33, 3: 35}",Drops all 4 conflicting feature groups (8 dedup rows)

@@ -1,0 +1,4 @@
+Index,Feature,LogOdds,OR,CI_Low,CI_High,p_value
+0,Native English (vs Non-Native),-1.0720,0.3423,0.1003,1.1680,0.0869
+1,Summer Term (vs Regular),-1.7865,0.1675,0.0203,1.3850,0.0974
+2,Class Size (+10 students),0.1250,1.1331,0.8153,1.5748,0.4567

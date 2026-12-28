@@ -1,0 +1,8 @@
+Index,Comparator,Δ Accuracy (Champ - Comp),Δ QWK (Champ - Comp),Wilcoxon p (1-sided QWK),Sig @ α=0.05,Holm-Adjusted p,Sig (Holm)
+0,01. Dummy (Most Freq),0.1318,0.3275,0.0000,YES *,0.0000,YES **
+1,"12. Gradient Boosting (d=2, Core-3)",0.0985,0.1600,0.0000,YES *,0.0002,YES **
+2,"10. Random Forest (d=3, Core-3)",0.0697,0.0703,0.0011,YES *,0.0053,YES **
+3,"15. LogReg (OHE-Full, w/ IDs)",0.0515,0.1051,0.0064,YES *,0.0257,YES **
+4,"14. LogReg (TE-Full, w/ IDs)",0.0333,0.0630,0.0991,No (tied),0.2974,No (tied)
+5,16. Soft Voting (LR+Ord+LDA),0.0015,0.0067,0.1239,No (tied),0.2477,No (tied)
+6,03. Ordinal LogReg (Core-3),0.0030,0.0037,0.2755,No (tied),0.2755,No (tied)
